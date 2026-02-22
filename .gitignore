@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.*
+crash.log
+
+# IDE
+.vscode/
