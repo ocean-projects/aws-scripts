@@ -26,3 +26,13 @@ Benefits:
 ## Reusable Workflow
 
 The primary workflow lives at:
+
+.github/workflows/terraform-ci-reusable.yml
+
+It can be consumed by other repositories like this:    
+
+```yaml
+jobs:
+  terraform:
+    uses: ocean-projects/aws-scripts/.github/workflows/terraform-ci-reusable.yml@main
+```
